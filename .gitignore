@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated artifacts
+build/
+output/
+
+# Local source files and media artifacts
+*.ppt
+*.pptx
+*.mp4
+*.wav
+
+# Local project data
+data/*.json
+!data/openai_voice_test.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
